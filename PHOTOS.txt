@@ -1,0 +1,20 @@
+PHOTOS (12 different photos, each used only once) - ALL 12 ARE NOW ADDED
+Put every photo in the folder:  public/photos   and use the EXACT file name (.jpg).
+If a photo is missing, the website shows a box saying "Add photo: file-name", so nothing breaks.
+
+ #   FILE NAME              WHERE IT APPEARS                    WHAT PICTURE TO USE                      STATUS
+ 1   hero.jpg               Big top banner                      Wide classroom / students (landscape)    done
+ 2   about.jpg              About + Motto section               Teacher with students                    done
+ 3   class-4-5.jpg          Card: Classes 4 & 5                 Students preparing / coaching            done
+ 4   class-6-7.jpg          Card: Classes 6 & 7                 Students in discussion / speaking        done
+ 5   class-8-9.jpg          Card: Classes 8 & 9                 Army cadets / physical training          done
+ 6   class-10.jpg           Card: Class 10                      Board exam study / classroom             done
+ 7   class-11.jpg           Card: Class 11                      NDA exam preparation / cadets writing    done
+ 8   class-12.jpg           Card: Class 12                      Senior students / library                done
+ 9   gallery-students.jpg   Gallery photo 1                     Students learning together               done
+10   gallery-army.jpg       Gallery photo 2                     Army officers training students          done
+11   gallery-sports.jpg     Gallery photo 3                     Sports, cricket, running                 done
+12   gallery-teachers.jpg   Gallery photo 4                     Teachers / mentors                       done
+
+Tips: use landscape photos about 1600 pixels wide for hero.jpg; about 900 pixels wide for the others.
+Free photo sites: unsplash.com, pexels.com

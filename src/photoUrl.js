@@ -1,0 +1,3 @@
+// Where files are kept. You do not need to change this file.
+export const photoUrl = (file) => "/photos/" + file;   // pictures  -> public/photos
+export const assetUrl = (path) => "/" + path;          // logo, video, forms -> public/...
